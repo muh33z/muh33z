@@ -6,7 +6,7 @@ Currently a 3rd-year CS student at FUTA.
 
 ---
 
-### 🛠️ The Stack
+### 🛠️ Tech Stack
 - **Frontend:** Next.js, React Three Fiber, GSAP
 - **Backend:** FastAPI, Supabase, PostgreSQL
 - **Design:** Figma, Framer
